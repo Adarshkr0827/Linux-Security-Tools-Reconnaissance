@@ -28,3 +28,9 @@
 
 ## 5. Conclusion
 Practiced Linux system administration, networking basics and introductory network reconnaissance using authorized localhost testing.
+
+## 6. UDP Scan
+- Performed UDP scan on localhost (127.0.0.1).
+- Command: sudo nmap -sU --top-ports 20 127.0.0.1
+- Result: All 20 scanned UDP ports were closed.
+- Scan completed successfully in 0.21 seconds.
