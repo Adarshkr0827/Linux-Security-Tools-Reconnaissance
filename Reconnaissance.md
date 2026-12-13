@@ -43,3 +43,9 @@ Common tools:
 
 ## 6. Conclusion
 Reconnaissance helps security professionals understand a target's publicly available information and identify potential areas for further security assessment.
+## 5. DNS Information Gathering
+
+- Used nslookup to query example.com.
+- DNS server: 10.255.255.254
+- Successfully resolved the domain name into IPv4 and IPv6 addresses.
+- This practical demonstrated DNS name resolution.
