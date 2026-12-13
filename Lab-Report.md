@@ -1,28 +1,30 @@
-# Controlled Reconnaissance Lab Report
+# Codomax Module 02 - Lab Report
 
-## 1. Objective
-The objective of this lab is to understand the basic process of reconnaissance and network enumeration in a controlled and authorized environment.
+## 1. Environment
+- Operating System: Ubuntu 26.04.1 LTS
+- Environment: Windows 11 WSL2
+- Linux Username: adarshubuntu
 
-## 2. Lab Environment
-- Operating System: Windows
-- Tools: To be configured
-- Target: Authorized lab environment only
+## 2. Linux Practical
+- Practiced basic Linux commands.
+- Created, copied, renamed and deleted files.
+- Practiced file permissions using chmod.
+- Checked system memory, disk usage and user groups.
 
-## 3. Activities
-The following activities are planned:
+## 3. Networking Practical
+- IP Address: 192.168.39.218
+- Default Gateway: 192.168.32.1
+- Network Interface: eth0
+- Internet Connectivity: Successful
+- Ping Result: 4 packets received, 0% packet loss.
 
-- Understand passive and active reconnaissance.
-- Learn basic DNS information gathering.
-- Explore network enumeration concepts.
-- Understand how Nmap can identify hosts and open ports.
+## 4. Reconnaissance Practical
+- Checked listening ports using ss -tuln.
+- Identified running network interfaces.
+- Installed Nmap 7.98.
+- Performed TCP SYN scan on localhost (127.0.0.1).
+- Result: Host was up; 1000 default TCP ports were closed.
+- Saved scan output in nmap-report.txt.
 
-## 4. Observations
-Practical observations will be added after completing the lab activities.
-
-## 5. Safety and Ethics
-- Only authorized systems will be tested.
-- No unauthorized scanning will be performed.
-- Lab activities will follow ethical cybersecurity practices.
-
-## 6. Conclusion
-This lab provides an introduction to controlled reconnaissance and network enumeration. Practical findings will be documented after completing the exercises.
+## 5. Conclusion
+Practiced Linux system administration, networking basics and introductory network reconnaissance using authorized localhost testing.
