@@ -39,3 +39,13 @@ Common uses:
 These tools help security professionals understand network activity and assess systems for security weaknesses.
 
 **Safety Note:** Use these tools only on systems you own or have explicit permission to test.
+
+## 7. Wireshark and TShark Practical
+
+- Installed Wireshark 4.6.4 and TShark.
+- Listed available network interfaces using `sudo tshark -D`.
+- Selected the loopback interface (`lo`) for packet capture.
+- Generated ICMP traffic using `ping -c 4 127.0.0.1`.
+- Captured and analyzed localhost traffic using TShark.
+- Result: Successfully captured 8 ICMP packets (4 Echo Requests and 4 Echo Replies).
+- Command used: `sudo tshark -i lo -f icmp -a duration:10`
